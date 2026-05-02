@@ -1,0 +1,232 @@
+{
+  "phase": 1,
+  "train_class_counts": {
+    "0": 700,
+    "1": 700
+  },
+  "val_class_counts": {
+    "0": 100,
+    "1": 100
+  },
+  "test_class_counts": {
+    "0": 200,
+    "1": 200
+  },
+  "selected_classes": [
+    3,
+    8
+  ],
+  "mnist_loader": "tensorflow",
+  "experiments": [
+    {
+      "experiment_name": "hog_logreg",
+      "fit_time_seconds": 0.46709585189819336,
+      "val_accuracy": 0.99,
+      "val_macro_f1": 0.99,
+      "test_accuracy": 0.9875,
+      "test_macro_f1": 0.9874999218745117,
+      "test_weighted_f1": 0.9874999218745117,
+      "confusion_matrix": [
+        [
+          197,
+          3
+        ],
+        [
+          2,
+          198
+        ]
+      ],
+      "feature_type": "hog",
+      "output_dim": 1296,
+      "cell_size": 4,
+      "block_size": 2,
+      "bins": 9,
+      "model_name": "logreg"
+    },
+    {
+      "experiment_name": "hog_knn",
+      "fit_time_seconds": 0.0,
+      "val_accuracy": 0.985,
+      "val_macro_f1": 0.9849996249906248,
+      "test_accuracy": 0.9775,
+      "test_macro_f1": 0.9774964838255977,
+      "test_weighted_f1": 0.9774964838255977,
+      "confusion_matrix": [
+        [
+          193,
+          7
+        ],
+        [
+          2,
+          198
+        ]
+      ],
+      "feature_type": "hog",
+      "output_dim": 1296,
+      "cell_size": 4,
+      "block_size": 2,
+      "bins": 9,
+      "model_name": "knn"
+    },
+    {
+      "experiment_name": "flatten_logreg",
+      "fit_time_seconds": 0.2504885196685791,
+      "val_accuracy": 0.96,
+      "val_macro_f1": 0.9599959995999598,
+      "test_accuracy": 0.9675,
+      "test_macro_f1": 0.9674981717721621,
+      "test_weighted_f1": 0.9674981717721621,
+      "confusion_matrix": [
+        [
+          192,
+          8
+        ],
+        [
+          5,
+          195
+        ]
+      ],
+      "feature_type": "flatten",
+      "output_dim": 784,
+      "model_name": "logreg"
+    },
+    {
+      "experiment_name": "pca_logreg",
+      "fit_time_seconds": 0.016283512115478516,
+      "val_accuracy": 0.98,
+      "val_macro_f1": 0.9799979997999799,
+      "test_accuracy": 0.965,
+      "test_macro_f1": 0.9649964996499649,
+      "test_weighted_f1": 0.964996499649965,
+      "confusion_matrix": [
+        [
+          191,
+          9
+        ],
+        [
+          5,
+          195
+        ]
+      ],
+      "feature_type": "pca",
+      "output_dim": 50,
+      "explained_variance_ratio_sum": 0.6963585416869748,
+      "model_name": "logreg"
+    },
+    {
+      "experiment_name": "flatten_knn",
+      "fit_time_seconds": 0.0,
+      "val_accuracy": 0.975,
+      "val_macro_f1": 0.9749993749843746,
+      "test_accuracy": 0.9625,
+      "test_macro_f1": 0.9624978905063408,
+      "test_weighted_f1": 0.9624978905063409,
+      "confusion_matrix": [
+        [
+          191,
+          9
+        ],
+        [
+          6,
+          194
+        ]
+      ],
+      "feature_type": "flatten",
+      "output_dim": 784,
+      "model_name": "knn"
+    },
+    {
+      "experiment_name": "pca_knn",
+      "fit_time_seconds": 0.0,
+      "val_accuracy": 0.98,
+      "val_macro_f1": 0.98,
+      "test_accuracy": 0.955,
+      "test_macro_f1": 0.9549718574108819,
+      "test_weighted_f1": 0.9549718574108818,
+      "confusion_matrix": [
+        [
+          186,
+          14
+        ],
+        [
+          4,
+          196
+        ]
+      ],
+      "feature_type": "pca",
+      "output_dim": 50,
+      "explained_variance_ratio_sum": 0.6963585416869748,
+      "model_name": "knn"
+    },
+    {
+      "experiment_name": "hog_gnb",
+      "fit_time_seconds": 0.7490243911743164,
+      "val_accuracy": 0.93,
+      "val_macro_f1": 0.9298878205128205,
+      "test_accuracy": 0.935,
+      "test_macro_f1": 0.9349202773397411,
+      "test_weighted_f1": 0.9349202773397413,
+      "confusion_matrix": [
+        [
+          180,
+          20
+        ],
+        [
+          6,
+          194
+        ]
+      ],
+      "feature_type": "hog",
+      "output_dim": 1296,
+      "cell_size": 4,
+      "block_size": 2,
+      "bins": 9,
+      "model_name": "gnb"
+    },
+    {
+      "experiment_name": "flatten_gnb",
+      "fit_time_seconds": 0.47881412506103516,
+      "val_accuracy": 0.865,
+      "val_macro_f1": 0.8637705290244456,
+      "test_accuracy": 0.8575,
+      "test_macro_f1": 0.8562702120014374,
+      "test_weighted_f1": 0.8562702120014373,
+      "confusion_matrix": [
+        [
+          153,
+          47
+        ],
+        [
+          10,
+          190
+        ]
+      ],
+      "feature_type": "flatten",
+      "output_dim": 784,
+      "model_name": "gnb"
+    },
+    {
+      "experiment_name": "pca_gnb",
+      "fit_time_seconds": 0.02879500389099121,
+      "val_accuracy": 0.79,
+      "val_macro_f1": 0.7869318181818181,
+      "test_accuracy": 0.8075,
+      "test_macro_f1": 0.8045672878635016,
+      "test_weighted_f1": 0.8045672878635017,
+      "confusion_matrix": [
+        [
+          137,
+          63
+        ],
+        [
+          14,
+          186
+        ]
+      ],
+      "feature_type": "pca",
+      "output_dim": 50,
+      "explained_variance_ratio_sum": 0.6963585416869748,
+      "model_name": "gnb"
+    }
+  ]
+}

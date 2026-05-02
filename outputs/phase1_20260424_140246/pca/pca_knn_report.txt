@@ -1,0 +1,17 @@
+Validation Report
+Class        Precision      Recall    F1-score     Support
+3               0.9800      0.9800      0.9800         100
+8               0.9800      0.9800      0.9800         100
+
+Accuracy        0.9800
+Macro F1        0.9800
+Weighted F1      0.9800
+
+Test Report
+Class        Precision      Recall    F1-score     Support
+3               0.9789      0.9300      0.9538         200
+8               0.9333      0.9800      0.9561         200
+
+Accuracy        0.9550
+Macro F1        0.9550
+Weighted F1      0.9550
